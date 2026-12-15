@@ -50,7 +50,7 @@ Cinco projetos, cada um com CI no GitHub Actions, relatório publicado e documen
 
 ## 📚 Estudos
 
-[Exercícios de Python](https://github.com/renatotester/pythonExercicios) · [Calculadora de idade](https://github.com/renatotester/calculeidade)
+[Exercícios de Python](https://github.com/renatotester/pythonExercicios) · [Calculadora de idade](https://github.com/renatotester/pythonExercicios/tree/main/calculadora-de-idade)
 
 ## 🧰 Tecnologias
 
