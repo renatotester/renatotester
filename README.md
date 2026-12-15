@@ -16,10 +16,11 @@ Desenvolvedor em formação, construindo jogos para o navegador, ferramentas de 
 
 - **[FitConectGymr](https://renatotester.github.io/FITCONECTGYMR/)**: app fitness com rede social, treinos e AI Coach (React + TypeScript) · [código](https://github.com/renatotester/FITCONECTGYMR)
 
+- **[AutoQA Playwright](https://github.com/renatotester/autoqa-playwright)**: auditoria automática de páginas web com Playwright (status, tempo de carregamento, erros de JS) · [ver relatório](https://renatotester.github.io/autoqa-playwright/)
 - **[VoiceBridge Access](https://github.com/renatotester/VoiceBridge-Access)**: assistente por voz acessível, com GPT online e respostas prontas offline · [abrir](https://renatotester.github.io/VoiceBridge-Access/)
 - **[API de pedidos (desafio Jitterbit)](https://github.com/renatotester/Desafio_jitterbit)**: Node.js, Express e MongoDB
 - **[Exercícios de Python](https://github.com/renatotester/pythonExercicios)** e **[Calculadora de idade](https://github.com/renatotester/calculeidade)**
 
 ## 🧰 Tecnologias
 
-JavaScript · HTML · CSS · Node.js · Express · MongoDB · React · TypeScript · Python
+Playwright · JavaScript · HTML · CSS · Node.js · Express · MongoDB · React · TypeScript · Python
