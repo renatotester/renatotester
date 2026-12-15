@@ -1,8 +1,22 @@
 # Olá, eu sou o Renato 👋
 
-Desenvolvedor em formação, com foco em **QA e automação de testes** e em aplicações web: jogos no navegador, ferramentas de acessibilidade e APIs.
+**QA Tester** com foco em **automação de testes** (Playwright + Node.js): testes E2E, API, acessibilidade, performance, relatórios automatizados e evidências. Também crio as aplicações que testo.
 
-## ⭐ Destaque
+## 🧪 Portfólio de QA
+
+Cinco projetos, cada um com CI no GitHub Actions, relatório publicado e documentação de QA. Os testes acharam **bugs reais**, que foram reportados e corrigidos.
+
+| # | Projeto e função | O que mostra | Abrir |
+|:-:|---|---|---|
+| 1 | **[Testes E2E de uma loja virtual](https://github.com/renatotester/qa-e2e-saucedemo)**<br>Garante que o cliente consegue entrar, escolher e comprar | Page Object Model, fixtures, dados, 3 navegadores, bugs com `test.fail()` | [relatório](https://renatotester.github.io/qa-e2e-saucedemo/) |
+| 2 | **[Testes de API REST](https://github.com/renatotester/qa-api-restful-booker)**<br>Valida CRUD, autenticação e contrato de uma API de reservas | JSON Schema (Ajv), casos negativos, 7 bugs documentados | [relatório](https://renatotester.github.io/qa-api-restful-booker/) |
+| 3 | **[Auditoria de acessibilidade WCAG 2.2](https://github.com/renatotester/qa-acessibilidade)**<br>Garante que pessoas com deficiência conseguem usar os apps | axe-core, teclado, leitor de tela, painel antes × depois | [painel](https://renatotester.github.io/qa-acessibilidade/) |
+| 4 | **[Testes de performance (Core Web Vitals)](https://github.com/renatotester/qa-performance)**<br>Mede a velocidade no PC e no celular 4G e barra lentidão | LCP, CLS, INP, orçamento, detecção de regressão | [painel](https://renatotester.github.io/qa-performance/) |
+| 5 | **[QA completo de um produto](https://github.com/renatotester/qa-finamoney)**<br>Ciclo inteiro: planejar, explorar, reportar, automatizar | Plano de teste, exploratório, Issues, BDD em Gherkin, regressão visual | [relatório](https://renatotester.github.io/qa-finamoney/) |
+
+**Resultados que os testes trouxeram:** 6 bugs encontrados e corrigidos no FinaMoney ([Issues](https://github.com/renatotester/finamoney/issues?q=label%3Abug+is%3Aclosed)) · carregamento do FitConectGymr no celular de **4,6 s para 1,8 s** · 3 problemas de acessibilidade corrigidos no VoiceBridge e na API de Pedidos.
+
+## ⭐ Ferramenta online
 
 **[Teste seu site · AutoQA Playwright](https://renatotester.github.io/autoqa-playwright/)**: digite o endereço de qualquer site e um Chromium real, controlado pelo Playwright, audita a página na hora. Ele mede o carregamento, procura erros de JavaScript e requisições com falha, confere 13 pontos de SEO e acessibilidade e tira prints de computador e celular. Tem API em Express, proteção contra SSRF, deploy com Docker e testes de API e de ponta a ponta. · [código](https://github.com/renatotester/autoqa-playwright)
 
@@ -32,4 +46,6 @@ Desenvolvedor em formação, com foco em **QA e automação de testes** e em apl
 
 ## 🧰 Tecnologias
 
-Playwright · JavaScript · TypeScript · Node.js · Express · MongoDB · React · Three.js · HTML · CSS · Python · Docker
+**QA:** Playwright · testes E2E, API, acessibilidade (axe-core, WCAG) e performance (Web Vitals) · BDD/Gherkin · regressão visual · plano de teste · teste exploratório · GitHub Actions
+
+**Desenvolvimento:** JavaScript · TypeScript · Node.js · Express · MongoDB · React · Three.js · HTML · CSS · Python · Docker
