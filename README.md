@@ -4,7 +4,7 @@ Desenvolvedor em formação, com foco em **QA e automação de testes** e em apl
 
 ## ⭐ Destaque
 
-**[AutoQA Playwright](https://renatotester.github.io/autoqa-playwright/)**: digite o endereço de qualquer site e um Chromium real, controlado pelo Playwright, audita a página na hora. Ele mede o carregamento, procura erros de JavaScript e requisições com falha, confere 13 pontos de SEO e acessibilidade e tira prints de computador e celular. Tem API em Express, proteção contra SSRF, deploy com Docker e testes de API e de ponta a ponta. · [código](https://github.com/renatotester/autoqa-playwright)
+**[Teste seu site · AutoQA Playwright](https://renatotester.github.io/autoqa-playwright/)**: digite o endereço de qualquer site e um Chromium real, controlado pelo Playwright, audita a página na hora. Ele mede o carregamento, procura erros de JavaScript e requisições com falha, confere 13 pontos de SEO e acessibilidade e tira prints de computador e celular. Tem API em Express, proteção contra SSRF, deploy com Docker e testes de API e de ponta a ponta. · [código](https://github.com/renatotester/autoqa-playwright)
 
 ## 🛠️ Aplicações
 
