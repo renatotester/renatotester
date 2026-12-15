@@ -32,6 +32,7 @@ Cinco projetos, cada um com CI no GitHub Actions, relatório publicado e documen
 
 | Projeto | O que é |
 |---|---|
+| [Parada Certa](https://renatotester.github.io/planejador-de-viagem/) | Planejador de viagens de carro: custo com combustível e pedágios e paradas na hora certa, com 38 testes de cálculo e 11 cenários E2E · [código](https://github.com/renatotester/planejador-de-viagem) |
 | [FinaMoney](https://renatotester.github.io/finamoney/) | Controle financeiro pessoal com gráficos em SVG, busca e exportação CSV · [código](https://github.com/renatotester/finamoney) |
 | [API de Pedidos](https://renatotester.github.io/Desafio_jitterbit/) | API REST em Node.js, Express e MongoDB (desafio Jitterbit), com documentação interativa e testes · [código](https://github.com/renatotester/Desafio_jitterbit) |
 | [VoiceBridge Access](https://renatotester.github.io/VoiceBridge-Access/) | Assistente por voz acessível, com respostas offline e GPT · [código](https://github.com/renatotester/VoiceBridge-Access) |
