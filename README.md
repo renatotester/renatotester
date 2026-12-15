@@ -4,6 +4,14 @@
 
 ## 🧪 Portfólio de QA
 
+### ⭐ Projeto destaque: [QA Store Lab](https://github.com/renatotester/qa-store-lab)
+
+Uma loja virtual (tela, API e banco de dados) testada em todas as camadas, como uma equipe de QA faria: **Cypress · Postman/Newman · SQL · k6 · Docker · GitHub Actions**. O pipeline injeta 4 bugs de propósito e reprova se algum passar despercebido. A automação encontrou **3 bugs reais**, que foram documentados e corrigidos.
+
+[📊 Painel de qualidade](https://renatotester.github.io/qa-store-lab/) · [🎯 Roteiro de 5 min para recrutadores](https://github.com/renatotester/qa-store-lab/blob/main/docs/ROTEIRO-RECRUTADOR.md) · [🐞 Bugs encontrados](https://github.com/renatotester/qa-store-lab/blob/main/docs/BUGS.md)
+
+### Outros projetos
+
 Cinco projetos, cada um com CI no GitHub Actions, relatório publicado e documentação de QA. Os testes acharam **bugs reais**, que foram reportados e corrigidos.
 
 | # | Projeto e função | O que mostra | Abrir |
