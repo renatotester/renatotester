@@ -14,6 +14,8 @@ Desenvolvedor em formação, construindo jogos para o navegador, ferramentas de 
 
 ## 🛠️ Projetos
 
+- **[FitConectGymr](https://renatotester.github.io/FITCONECTGYMR/)**: app fitness com rede social, treinos e AI Coach (React + TypeScript) · [código](https://github.com/renatotester/FITCONECTGYMR)
+
 - **[VoiceBridge Access](https://github.com/renatotester/VoiceBridge-Access)**: assistente por voz acessível, com GPT online e respostas prontas offline · [abrir](https://renatotester.github.io/VoiceBridge-Access/)
 - **[API de pedidos (desafio Jitterbit)](https://github.com/renatotester/Desafio_jitterbit)**: Node.js, Express e MongoDB
 - **[Exercícios de Python](https://github.com/renatotester/pythonExercicios)** e **[Calculadora de idade](https://github.com/renatotester/calculeidade)**
