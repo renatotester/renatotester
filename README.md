@@ -1,61 +1,103 @@
-# Olá, eu sou o Renato 👋
+<div align="center">
 
-**QA Tester** com foco em **automação de testes** (Playwright + Node.js): testes E2E, API, acessibilidade, performance, relatórios automatizados e evidências. Também crio as aplicações que testo.
+<img src="perfil/cabecalho.svg" width="100%" alt="Renato Bernardo, QA Tester, automação de testes. Portugal." />
 
-## 🧪 Portfólio de QA
+<br/>
 
-### ⭐ Projeto destaque: [QA Store Lab](https://github.com/renatotester/qa-store-lab)
+<a href="https://www.linkedin.com/in/renato-bernardo-55061616/"><img src="https://img.shields.io/badge/LINKEDIN-11131b?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="https://github.com/renatotester/qa-store-lab/blob/main/docs/ROTEIRO-RECRUTADOR.md"><img src="https://img.shields.io/badge/ROTEIRO%20PARA%20RECRUTADORES-a78bfa?style=for-the-badge" alt="Roteiro de 5 minutos para recrutadores" /></a>
+<a href="https://renatotester.github.io/qa-store-lab/"><img src="https://img.shields.io/badge/PAINEL%20DE%20QUALIDADE-11131b?style=for-the-badge&logo=github&logoColor=22d3ee" alt="Painel de qualidade" /></a>
 
-Uma loja virtual (tela, API e banco de dados) testada em todas as camadas, como uma equipe de QA faria: **Cypress · Postman/Newman · SQL · k6 · Docker · GitHub Actions**. O pipeline injeta 4 bugs de propósito e reprova se algum passar despercebido. A automação encontrou **3 bugs reais**, que foram documentados e corrigidos.
+</div>
 
-[🛒 Loja online](https://qa-store-lab.onrender.com/) · [📊 Painel de qualidade](https://renatotester.github.io/qa-store-lab/) · [🎯 Roteiro de 5 min para recrutadores](https://github.com/renatotester/qa-store-lab/blob/main/docs/ROTEIRO-RECRUTADOR.md) · [🐞 Bugs encontrados](https://github.com/renatotester/qa-store-lab/blob/main/docs/BUGS.md)
+## <img src="perfil/t-sobre.svg" width="100%" alt="01 / Sobre" />
 
-### Outros projetos
+<img src="perfil/sobre.svg" width="100%" alt="Mais de 20 anos na Marinha do Brasil cuidando de eletrônica, redes e comunicações. Hoje encontro defeitos em software antes do usuário. Pós-graduação em Análise de Sistemas e em Engenharia Elétrica com ênfase em Automação. Busco vaga de QA." />
 
-Cinco projetos, cada um com CI no GitHub Actions, relatório publicado e documentação de QA. Os testes acharam **bugs reais**, que foram reportados e corrigidos.
+## <img src="perfil/t-resultados.svg" width="100%" alt="02 / Resultados" />
 
-| # | Projeto e função | O que mostra | Abrir |
-|:-:|---|---|---|
-| 1 | **[Testes E2E de uma loja virtual](https://github.com/renatotester/qa-e2e-saucedemo)**<br>Garante que o cliente consegue entrar, escolher e comprar | Page Object Model, fixtures, dados, 3 navegadores, bugs com `test.fail()` | [relatório](https://renatotester.github.io/qa-e2e-saucedemo/) |
-| 2 | **[Testes de API REST](https://github.com/renatotester/qa-api-restful-booker)**<br>Valida CRUD, autenticação e contrato de uma API de reservas | JSON Schema (Ajv), casos negativos, 7 bugs documentados | [relatório](https://renatotester.github.io/qa-api-restful-booker/) |
-| 3 | **[Auditoria de acessibilidade WCAG 2.2](https://github.com/renatotester/qa-acessibilidade)**<br>Garante que pessoas com deficiência conseguem usar os apps | axe-core, teclado, leitor de tela, painel antes × depois | [painel](https://renatotester.github.io/qa-acessibilidade/) |
-| 4 | **[Testes de performance (Core Web Vitals)](https://github.com/renatotester/qa-performance)**<br>Mede a velocidade no PC e no celular 4G e barra lentidão | LCP, CLS, INP, orçamento, detecção de regressão | [painel](https://renatotester.github.io/qa-performance/) |
-| 5 | **[QA completo de um produto](https://github.com/renatotester/qa-finamoney)**<br>Ciclo inteiro: planejar, explorar, reportar, automatizar | Plano de teste, exploratório, Issues, BDD em Gherkin, regressão visual | [relatório](https://renatotester.github.io/qa-finamoney/) |
+<img src="perfil/resultados.svg" width="100%" alt="19 bugs documentados em 4 projetos. 4 de 4 defeitos colocados de propósito foram apanhados no CI. Carregamento no celular de 4,6 para 1,8 segundo." />
 
-**Resultados que os testes trouxeram:** 6 bugs encontrados e corrigidos no FinaMoney ([Issues](https://github.com/renatotester/finamoney/issues?q=label%3Abug+is%3Aclosed)) · carregamento do FitConectGymr no celular de **4,6 s para 1,8 s** · 3 problemas de acessibilidade corrigidos no VoiceBridge e na API de Pedidos.
+## <img src="perfil/t-projetos.svg" width="100%" alt="03 / Projetos de QA" />
 
-## ⭐ Ferramenta online
+<p align="center">
+  <a href="https://github.com/renatotester/qa-store-lab"><img src="perfil/storelab.svg" width="414" alt="QA Store Lab: loja virtual testada em todas as camadas" /></a>
+  <a href="https://github.com/renatotester/qa-e2e-saucedemo"><img src="perfil/e2e.svg" width="414" alt="Testes E2E de loja virtual com Playwright" /></a>
+  <a href="https://github.com/renatotester/qa-api-restful-booker"><img src="perfil/api.svg" width="414" alt="Testes de API REST, 7 bugs documentados" /></a>
+  <a href="https://github.com/renatotester/qa-finamoney"><img src="perfil/finamoney.svg" width="414" alt="QA completo do FinaMoney, 6 bugs corrigidos" /></a>
+  <a href="https://github.com/renatotester/qa-acessibilidade"><img src="perfil/acessibilidade.svg" width="414" alt="Auditoria de acessibilidade WCAG 2.2" /></a>
+  <a href="https://github.com/renatotester/qa-performance"><img src="perfil/performance.svg" width="414" alt="Testes de performance, Core Web Vitals" /></a>
+</p>
 
-**[Teste seu site · AutoQA Playwright](https://renatotester.github.io/autoqa-playwright/)**: digite o endereço de qualquer site e um Chromium real, controlado pelo Playwright, audita a página na hora. Ele mede o carregamento, procura erros de JavaScript e requisições com falha, confere 13 pontos de SEO e acessibilidade e tira prints de computador e celular. Tem API em Express, proteção contra SSRF, deploy com Docker e testes de API e de ponta a ponta. · [código](https://github.com/renatotester/autoqa-playwright)
+<p align="center"><b>Relatórios ao vivo:</b> <a href="https://renatotester.github.io/qa-store-lab/">Store Lab</a> · <a href="https://renatotester.github.io/qa-e2e-saucedemo/">E2E</a> · <a href="https://renatotester.github.io/qa-api-restful-booker/">API</a> · <a href="https://renatotester.github.io/qa-finamoney/">FinaMoney</a> · <a href="https://renatotester.github.io/qa-acessibilidade/">Acessibilidade</a> · <a href="https://renatotester.github.io/qa-performance/">Performance</a></p>
 
-## 🛠️ Aplicações
+## <img src="perfil/t-apps.svg" width="100%" alt="04 / Aplicações" />
+
+<p align="center">
+  <a href="https://renatotester.github.io/autoqa-playwright/"><img src="perfil/autoqa.svg" width="414" alt="Teste seu site: ferramenta online de auditoria" /></a>
+  <a href="https://renatotester.github.io/desfibriladores-no-mundo/"><img src="perfil/desfibriladores.svg" width="414" alt="Desfibriladores no Mundo: mapa com mais de 370 mil aparelhos" /></a>
+  <a href="https://renatotester.github.io/planejador-de-viagem/"><img src="perfil/parada.svg" width="414" alt="Parada Certa: planejador de viagens de carro" /></a>
+  <a href="https://renatotester.github.io/VoiceBridge-Access/"><img src="perfil/voicebridge.svg" width="414" alt="VoiceBridge: assistente por voz acessível" /></a>
+</p>
+
+<details>
+<summary><b>Outras aplicações, jogos e estudos</b></summary>
+
+<br/>
 
 | Projeto | O que é |
 |---|---|
-| [Desfibriladores no Mundo](https://renatotester.github.io/desfibriladores-no-mundo/) | Utilidade pública: mapa com mais de 370 mil desfibriladores de 8 fontes, com nome do lugar, endereço e rota no Google Maps, com 88 testes de dados e 18 cenários E2E · [código](https://github.com/renatotester/desfibriladores-no-mundo) |
-| [Parada Certa](https://renatotester.github.io/planejador-de-viagem/) | Planejador de viagens de carro para qualquer país: custo com combustível e pedágios e paradas na hora certa, com 90 testes de cálculo e 21 cenários E2E · [código](https://github.com/renatotester/planejador-de-viagem) |
-| [FinaMoney](https://renatotester.github.io/finamoney/) | Controle financeiro pessoal com gráficos em SVG, busca e exportação CSV · [código](https://github.com/renatotester/finamoney) |
-| [API de Pedidos](https://renatotester.github.io/Desafio_jitterbit/) | API REST em Node.js, Express e MongoDB (desafio Jitterbit), com documentação interativa e testes · [código](https://github.com/renatotester/Desafio_jitterbit) |
-| [VoiceBridge Access](https://renatotester.github.io/VoiceBridge-Access/) | Assistente por voz acessível, com respostas offline e GPT · [código](https://github.com/renatotester/VoiceBridge-Access) |
+| [FinaMoney](https://renatotester.github.io/finamoney/) | Controle financeiro pessoal com gráficos, busca e exportação CSV · [código](https://github.com/renatotester/finamoney) |
+| [API de Pedidos](https://renatotester.github.io/Desafio_jitterbit/) | API REST em Node.js, Express e MongoDB, com documentação interativa e testes · [código](https://github.com/renatotester/Desafio_jitterbit) |
 | [FitConectGymr](https://renatotester.github.io/FITCONECTGYMR/) | App fitness em React e TypeScript · [código](https://github.com/renatotester/FITCONECTGYMR) |
-
-## 🎮 Jogos (clique para jogar)
-
-| Jogo | O que é |
-|---|---|
-| [CARFUT2050: Neon OSM Racer](https://renatotester.github.io/CARFUT2050/) | Corrida 3D neon numa cidade gerada do OpenStreetMap (Three.js) · [código](https://github.com/renatotester/CARFUT2050) |
+| [CARFUT2050: Neon OSM Racer](https://renatotester.github.io/CARFUT2050/) | Corrida 3D neon numa cidade gerada do OpenStreetMap · [código](https://github.com/renatotester/CARFUT2050) |
 | [ASTRO OPS v2.5](https://renatotester.github.io/asteroid2game/) | Nave estilo Asteroids, com controle pelo celular · [código](https://github.com/renatotester/asteroid2game) |
 | [Submarine Rescue v3](https://renatotester.github.io/gamesubmarin2-S30/) | Resgate submarino com torpedos e áudio · [código](https://github.com/renatotester/gamesubmarin2-S30) |
 | [Submarino Tupi: A Caçada](https://renatotester.github.io/gamesubmarine30/) | Caçada submarina · [código](https://github.com/renatotester/gamesubmarine30) |
 | [Shadowing em inglês](https://renatotester.github.io/shadowinglison/) | Treino de pronúncia em inglês · [código](https://github.com/renatotester/shadowinglison) |
 | [Jogo da Velha](https://renatotester.github.io/jogodavelha/) | O clássico, em JavaScript · [código](https://github.com/renatotester/jogodavelha) |
+| [Exercícios de Python](https://github.com/renatotester/pythonExercicios) | Estudos, com uma [calculadora de idade](https://github.com/renatotester/pythonExercicios/tree/main/calculadora-de-idade) |
 
-## 📚 Estudos
+</details>
 
-[Exercícios de Python](https://github.com/renatotester/pythonExercicios) · [Calculadora de idade](https://github.com/renatotester/pythonExercicios/tree/main/calculadora-de-idade)
+## <img src="perfil/t-carreira.svg" width="100%" alt="05 / Trajetória" />
 
-## 🧰 Tecnologias
+<img src="perfil/carreira.svg" width="100%" alt="1997 Marinha do Brasil. 2003 supervisor de redes e eletrônica em submarinos. 2018 Antártica. 2019 Ceará. 2026 QA em Portugal." />
 
-**QA:** Playwright · testes E2E, API, acessibilidade (axe-core, WCAG) e performance (Web Vitals) · BDD/Gherkin · regressão visual · plano de teste · teste exploratório · GitHub Actions
+## <img src="perfil/t-stack.svg" width="100%" alt="06 / Tecnologias" />
 
-**Desenvolvimento:** JavaScript · TypeScript · Node.js · Express · MongoDB · React · Three.js · HTML · CSS · Python · Docker
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,nodejs,express,cypress,postman,docker,git,github,githubactions,sqlite,mongodb,react,threejs,html,css,py,vscode&theme=dark&perline=9" alt="JavaScript, TypeScript, Node.js, Express, Cypress, Postman, Docker, Git, GitHub, GitHub Actions, SQLite, MongoDB, React, Three.js, HTML, CSS, Python e VS Code" />
+</p>
+
+◆ **TESTES**<br>
+<kbd>Playwright</kbd> <kbd>Cypress</kbd> <kbd>Postman</kbd> <kbd>Newman</kbd> <kbd>k6</kbd> <kbd>axe-core</kbd> <kbd>Gherkin</kbd>
+
+◆ **PROCESSO**<br>
+<kbd>Plano de teste</kbd> <kbd>Casos de teste</kbd> <kbd>Teste exploratório</kbd> <kbd>Relatório de bugs</kbd> <kbd>Regressão visual</kbd> <kbd>CI</kbd>
+
+◆ **CÓDIGO**<br>
+<kbd>JavaScript</kbd> <kbd>TypeScript</kbd> <kbd>Node.js</kbd> <kbd>SQL</kbd> <kbd>HTML</kbd> <kbd>CSS</kbd> <kbd>Python</kbd>
+
+◆ **SISTEMAS**<br>
+<kbd>Redes</kbd> <kbd>Eletrônica</kbd> <kbd>Segurança da informação</kbd> <kbd>Comunicação por satélite</kbd>
+
+## <img src="perfil/t-testes.svg" width="100%" alt="07 / Qualidade" />
+
+<img src="perfil/bugs.svg" width="100%" alt="Bugs documentados: API Restful Booker 7, FinaMoney 6, QA Store Lab 3, SauceDemo 3" />
+
+<img src="perfil/linguagens.svg" width="100%" alt="Linguagens mais usadas nos projetos públicos" />
+
+## <img src="perfil/t-contato.svg" width="100%" alt="08 / Contato" />
+
+<div align="center">
+
+<p><em>Busco vaga de QA.</em></p>
+
+<a href="https://www.linkedin.com/in/renato-bernardo-55061616/">LinkedIn</a> · <a href="https://github.com/renatotester?tab=repositories">Repositórios</a>
+
+<br/><br/>
+
+<img src="perfil/rodape.svg" width="100%" alt="Obrigado pela visita" />
+
+</div>
