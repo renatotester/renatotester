@@ -16,11 +16,12 @@
 
 ## <img src="perfil/t-resultados.svg" width="100%" alt="02 / Resultados" />
 
-<img src="perfil/resultados.svg" width="100%" alt="19 bugs documentados em 4 projetos. 4 de 4 defeitos colocados de propósito foram apanhados no CI. Carregamento no celular de 4,6 para 1,8 segundo." />
+<img src="perfil/resultados.svg" width="100%" alt="19 bugs documentados em 4 projetos. 10 de 10 defeitos colocados de propósito foram apanhados no CI. Carregamento no celular de 4,6 para 1,8 segundo." />
 
 ## <img src="perfil/t-projetos.svg" width="100%" alt="03 / Projetos de QA" />
 
 <p align="center">
+  <a href="https://renatotester.github.io/auto-test-cypress/"><img src="perfil/autotest.svg" width="832" alt="Auto Test Cypress: 68 testes contra uma API com login por token, com demonstração no navegador" /></a>
   <a href="https://github.com/renatotester/qa-store-lab"><img src="perfil/storelab.svg" width="414" alt="QA Store Lab: loja virtual testada em todas as camadas" /></a>
   <a href="https://github.com/renatotester/qa-e2e-saucedemo"><img src="perfil/e2e.svg" width="414" alt="Testes E2E de loja virtual com Playwright" /></a>
   <a href="https://github.com/renatotester/qa-api-restful-booker"><img src="perfil/api.svg" width="414" alt="Testes de API REST, 7 bugs documentados" /></a>
@@ -29,7 +30,7 @@
   <a href="https://github.com/renatotester/qa-performance"><img src="perfil/performance.svg" width="414" alt="Testes de performance, Core Web Vitals" /></a>
 </p>
 
-<p align="center"><b>Relatórios ao vivo:</b> <a href="https://renatotester.github.io/qa-store-lab/">Store Lab</a> · <a href="https://renatotester.github.io/qa-e2e-saucedemo/">E2E</a> · <a href="https://renatotester.github.io/qa-api-restful-booker/">API</a> · <a href="https://renatotester.github.io/qa-finamoney/">FinaMoney</a> · <a href="https://renatotester.github.io/qa-acessibilidade/">Acessibilidade</a> · <a href="https://renatotester.github.io/qa-performance/">Performance</a></p>
+<p align="center"><b>Relatórios ao vivo:</b> <a href="https://renatotester.github.io/auto-test-cypress/relatorio/index.html">Auto Test</a> · <a href="https://renatotester.github.io/qa-store-lab/">Store Lab</a> · <a href="https://renatotester.github.io/qa-e2e-saucedemo/">E2E</a> · <a href="https://renatotester.github.io/qa-api-restful-booker/">API</a> · <a href="https://renatotester.github.io/qa-finamoney/">FinaMoney</a> · <a href="https://renatotester.github.io/qa-acessibilidade/">Acessibilidade</a> · <a href="https://renatotester.github.io/qa-performance/">Performance</a></p>
 
 ## <img src="perfil/t-apps.svg" width="100%" alt="04 / Aplicações" />
 

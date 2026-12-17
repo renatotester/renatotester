@@ -104,13 +104,13 @@ print('sobre fim', y); salva('sobre', W, y - 2, 'Mais de 20 anos na Marinha do B
 
 # resultados
 c = ''
-for i, (cor, n, rot, tit, sub, d) in enumerate([(OURO, '19', 'BUGS', 'documentados', 'em 4 projetos de QA', 'Com passos para repetir, gravidade e resultado esperado'), (SU, '4/4', 'DEFEITOS', 'apanhados no CI', 'QA Store Lab', 'Colocados de propósito para provar que os testes funcionam'), (CIANO, '1,8s', 'CELULAR', 'eram 4,6 s', 'app FitConectGymr', 'Tempo de carregamento medido e reduzido')]):
+for i, (cor, n, rot, tit, sub, d) in enumerate([(OURO, '19', 'BUGS', 'documentados', 'em 4 projetos de QA', 'Com passos para repetir, gravidade e resultado esperado'), (SU, '10/10', 'DEFEITOS', 'apanhados no CI', 'em 2 projetos de QA', 'Colocados de propósito para provar que os testes funcionam'), (CIANO, '1,8s', 'CELULAR', 'eram 4,6 s', 'app FitConectGymr', 'Tempo de carregamento medido e reduzido')]):
     x = i * 300; c += f'<g transform="translate({x} 0)"><rect x=".75" y="1" width="278.5" height="196" rx="12" fill="{F2}" stroke="{L}" stroke-width="1.5"/><path d="M8 2h264" stroke="{cor}" stroke-width="4" stroke-linecap="round"/>'
     c += f'<circle class="g" cx="56" cy="62" r="39" fill="none" stroke="{cor}" stroke-opacity=".45" stroke-width="1.5" stroke-dasharray="2 7" style="transform-origin:56px 62px"/><circle cx="56" cy="62" r="31" fill="{cor}" fill-opacity=".14" stroke="{cor}" stroke-width="2"/>'
-    c += t(56, 69, n, 20, 900, cor, 'middle') + m(108, 55, rot, 12, cor, 1.3, 700) + t(108, 79, tit, 19, 700) + m(24, 126, sub, 12.5, AP)
+    c += t(56, 68, n, 20 if len(n) < 5 else 17, 900, cor, 'middle') + m(108, 55, rot, 12, cor, 1.3, 700) + t(108, 79, tit, 19, 700) + m(24, 126, sub, 12.5, AP)
     for k, l in enumerate(quebra(d, 16.5, 400, 236)): c += t(24, 151 + k * 21, l, 16.5, 400, '#dfe2ec')
     c += '</g>'
-salva('resultados', W, 198, '19 bugs documentados em 4 projetos de QA. 4 de 4 defeitos colocados de propósito foram apanhados no CI do QA Store Lab. Carregamento no celular do FitConectGymr caiu de 4,6 para 1,8 segundo.', c, '.g{animation:g 24s linear infinite}@keyframes g{to{transform:rotate(360deg)}}')
+salva('resultados', W, 198, '19 bugs documentados em 4 projetos de QA. 10 de 10 defeitos colocados de propósito foram apanhados no CI, em 2 projetos. Carregamento no celular do FitConectGymr caiu de 4,6 para 1,8 segundo.', c, '.g{animation:g 24s linear infinite}@keyframes g{to{transform:rotate(360deg)}}')
 
 # cartões
 def cartao(nome, cor, area, tit, desc, tags, selo=None, estado='PÚBLICO'):
@@ -140,6 +140,26 @@ cartao('autoqa', CIANO, 'FERRAMENTA ONLINE', 'Teste seu site', 'Digite um endere
 cartao('desfibriladores', ROSA, 'UTILIDADE PÚBLICA', 'Desfibriladores', 'Mapa mundial com mais de 370 mil desfibriladores, com endereço e rota até o mais próximo.', ['JavaScript', 'Mapas', '106 testes'])
 cartao('parada', VERDE, 'VIAGEM DE CARRO', 'Parada Certa', 'Planeja viagens em qualquer país: combustível, pedágios e paradas na hora certa.', ['JavaScript', 'Mapas', '111 testes'])
 cartao('voicebridge', ROXO, 'ACESSIBILIDADE · IA', 'VoiceBridge', 'Assistente por voz acessível que responde com GPT e também funciona sem internet.', ['JavaScript', 'GPT', 'Voz'])
+
+# cartão largo do Auto Test Cypress, com o selo de segurança do projeto
+import math
+def guilhoche(raio, alt, n, cor, giro):
+    p = ''
+    for i in range(7):
+        f = i / 7 * math.tau; pts = []
+        for k in range(n * 9):
+            a = k / (n * 9) * math.tau; r = raio + alt * math.sin(n * a + f) * (.62 + .38 * math.cos(3 * a - f)); pts.append(f'{r * math.cos(a):.1f} {r * math.sin(a):.1f}')
+        p += 'M' + 'L'.join(pts) + 'Z'
+    return f'<path class="{giro}" d="{p}" fill="none" stroke="{cor}" stroke-width=".8"/>'
+LIMA, w, h = '#d6ff57', 880, 244
+c = f'<defs><radialGradient id="g" cx=".84" cy=".5" r=".55"><stop offset="0" stop-color="{ROXO}" stop-opacity=".34"/><stop offset="1" stop-color="{ROXO}" stop-opacity="0"/></radialGradient></defs>' + caixa(w, h, 13) + f'<rect x=".75" y=".75" width="{w - 1.5}" height="{h - 1.5}" rx="13" fill="url(#g)"/><path d="M26 1.5h150" stroke="{LIMA}" stroke-width="3" stroke-linecap="round"/>'
+c += m(26, 42, 'SEGURANÇA DE LOGIN · API E TELA', 12, LIMA, 1.2, 700) + t(26, 86, 'Auto Test Cypress', 32, 900)
+for k, l in enumerate(quebra('Oito ataques contra uma API com login por token: vencido, falsificado, de outra pessoa. São 68 testes, que também acharam os 6 defeitos plantados na API.', 18.5, 400, 560)): c += t(26, 122 + k * 26, l, 18.5, 400, '#d3d6e2')
+x = 26
+for g in ['Cypress', 'API', 'JWT', 'axe-core', 'GitHub Actions']:
+    wt = len(g) * 6.9 + 22; c += f'<rect x="{x}" y="198" width="{wt:.0f}" height="26" rx="13" fill="{LIMA}" fill-opacity=".1" stroke="{LIMA}" stroke-opacity=".5"/>' + m(x + 11, 215, g, 11.5, LIMA); x = round(x + wt + 8)
+c += f'<g transform="translate(744 122)"><circle r="106" fill="none" stroke="{L}" stroke-width="3"/><circle class="v" r="106" fill="none" stroke="{LIMA}" stroke-width="3" pathLength="100" stroke-dasharray="100" transform="rotate(-90)"/>' + guilhoche(88, 10, 18, '#ffb35c', 'r1') + guilhoche(64, 11, 13, LIMA, 'r2') + guilhoche(43, 7, 10, '#74cbff', 'r1') + t(0, 3, '8/8', 21, 900, BR, 'middle') + t(0, 18, 'barrados', 12, 400, BR, 'middle') + '</g>'
+salva('autotest', w, h, 'Auto Test Cypress. 68 testes contra uma API com login por token. Oito ataques barrados e 6 defeitos plantados encontrados.', c, '.r1{animation:r 60s linear infinite}.r2{animation:r 80s linear infinite reverse}@keyframes r{to{transform:rotate(360deg)}}.v{animation:v 30s linear infinite}@keyframes v{from{stroke-dashoffset:0}to{stroke-dashoffset:-100}}')
 
 # trajetória
 c = caixa(W, 262, 14) + f'<path d="M52 44V222" stroke="{L}" stroke-width="3"/>'
